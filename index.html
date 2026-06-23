@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <style>
+        body { background-color: #000; color: #fff; font-family: 'Courier New', monospace; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; }
+        .container { text-align: center; border: 1px solid #fff; padding: 40px; box-shadow: 0 0 15px #fff; }
+        input { background: #000; color: #fff; border: 1px solid #fff; padding: 10px; margin: 5px; width: 200px; }
+        button { background: #fff; color: #000; border: none; padding: 10px 20px; cursor: pointer; font-weight: bold; }
+        #app { display: none; }
+    </style>
+</head>
+<body>
+
+    <div id="login" class="container">
+        <h2>Admin Girişi</h2>
+        <input type="text" id="user" placeholder="Ad"><br>
+        <input type="password" id="pass" placeholder="Şifre"><br>
+        <button onclick="checkLogin()">Ücretsiz Giriş</button>
+    </div>
+
+    <div id="app" class="container">
+        <h1>Deobfuscate Et !</h1>
+        <textarea id="inputData" rows="5" cols="40" placeholder="Kodları buraya yapıştırın..."></textarea><br>
+        <button onclick="deobfuscate()">Gönder</button>
+        <div id="result" style="margin-top:20px; color: #0f0;"></div>
+    </div>
+
+    <script>
+        function checkLogin() {
+            if(document.getElementById('user').value == "Luxy" && document.getElementById('pass').value == "Qwexzy") {
+                document.getElementById('login').style.display = 'none';
+                document.getElementById('app').style.display = 'block';
+            } else { alert("Hatalı Giriş!"); }
+        }
+
+        function deobfuscate() {
+            let data = document.getElementById('inputData').value;
+            // BURAYA DEOBFUSCATION MANTIĞINI EKLEMELİSİNİZ
+            // Örnek: Veriyi parçalayıp ASCII kodlarını karaktere çevirme işlemi
+            let result = "Çözülmüş veri burada görünecek (Algoritma gerekli)"; 
+            document.getElementById('result').innerText = result;
+        }
+    </script>
+</body>
+</html>
+
